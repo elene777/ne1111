@@ -1,0 +1,139 @@
+body {
+
+  font-family: Arial, sans-serif;
+
+  background: #f3f3f3;
+
+  text-align: center;
+
+  padding: 30px;
+
+}
+
+.header h1 {
+
+  margin: 10px 0;
+
+}
+
+.subtitle {
+
+  color: #666;
+
+}
+
+.wrapper {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 30px;
+
+  margin-top: 40px;
+
+  flex-wrap: wrap;
+
+}
+
+.card {
+
+  background: #e9e9e9;
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  width: 260px;
+
+  text-align: left;
+
+}
+
+h3 {
+
+  margin-bottom: 15px;
+
+}
+
+.mt {
+
+  margin-top: 20px;
+
+}
+
+input {
+
+  width: 100%;
+
+  padding: 10px;
+
+  margin-bottom: 10px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  outline: none;
+
+  background: #ddd;
+
+}
+
+.row {
+
+  display: flex;
+
+  gap: 10px;
+
+}
+
+.row input {
+
+  width: 50%;
+
+}
+
+.actions {
+
+  margin-top: 40px;
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 80px;
+
+}
+
+.circle {
+
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 24px;
+
+  color: white;
+
+}
+
+.red {
+
+  background: #ff5c5c;
+
+}
+
+.green {
+
+  background: #4caf50;
+
+}
